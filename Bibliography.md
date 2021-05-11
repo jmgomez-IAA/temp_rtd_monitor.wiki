@@ -13,7 +13,9 @@ by Bonnie Baker 1998
 
 This application note will cover the most popular temperature sensor technologies to a level of detail that will give the reader insight into how to determine which sensor is most appropriate for the application.
 
+
 [Temperature Sensing Technologies](../blob/master/bib/tn_mcp_an679_Temperature Sensing Technologies.pdf)
+
 
 ### Understanding Ratiometric Conversions
 by Russell Anderson 2004
