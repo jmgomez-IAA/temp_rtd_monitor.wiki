@@ -7,8 +7,7 @@ This project is related with the MEU-MTD of PLATO 2.0. The MTD is equiped with 8
 
 ## Design
 The IAA-E-D34 board is a hut for RPI3 that allows to measures of 4 RTDs. It includes an ADC and an Analog Multiplexer. This design uses dual-matched current source from the ADC to excite the RTDs. The current is switched between the four RTDs using the Analog Mux.
-
-[! Block Diagram](images/dwg_iaa-e-d34_block-diagram.jpg)
+![Block Diagram](images/dwg_iaa-e-d34_block-diagram.jpg)
 
 ### ADC ADS1248
 The ADS1248 provides a complete front-end solution for temperature sensor applications including thermal couples, thermistors, and RTDs.
