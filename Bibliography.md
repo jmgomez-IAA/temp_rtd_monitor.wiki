@@ -8,19 +8,19 @@ There are many resource available for RTD project.
 
 ## Application Notes
 
-[Temperature Sensing Technologies](../blob/master/bib/tn_mcp_an679_Temperature Sensing Technologies.pdf)
+[Temperature Sensing Technologies](../blob/master/bib/tn_mcp_an679_Temperature_Sensing_Technologies.pdf)
 
-[Understanding Ratiometric Conversions](../blob/master/bib/an_ti_sbaa110_Understanding ratiometric conversions.pdf)
+[Understanding Ratiometric Conversions](../blob/master/bib/an_ti_sbaa110_Understanding_ratiometric_conversions.pdf)
 
 [A Basic Guide to RTD Measurements](../blob/master/bib/an_ti_sbaa275_A_BasicGuide_RTD_Measurements_Joseph_Wu.pdf)
 
-[Hardware-Compensated Ratiometric 3-Wire RTD System](../blob/master/bib/an_ti_tidu145_Hardware-Compensated Ratiometric 3-Wire RTD System.pdf)
+[Hardware-Compensated Ratiometric 3-Wire RTD System](../blob/master/bib/an_ti_tidu145_Hardware-Compensated_Ratiometric_3-Wire_RTD_System.pdf)
 
 [Analog Front End (AFE) for Sensing Temperature in Smart Grid Applications Using RTD](../blob/master/bib/an_ti_tidu575_AFE_sensing_Temperature_using_RTD.pdf)
 
-[Precision Temperature-Sensing With RTD Circuits](../blob/master/bib/tn_mcp_an687c_Precision Temperature-Sensing With RTD Circuits.pdf)
+[Precision Temperature-Sensing With RTD Circuits](../blob/master/bib/tn_mcp_an687c_Precision_Temperature-Sensing_With_RTD_Circuits.pdf)
 
-[Thermistor Temperature Transducer to ADC Application](../blob/master/bib/tn_ti_sloa052_Thermistor_Temperature_Transducer_to_ADC Application.pdf)
+[Thermistor Temperature Transducer to ADC Application](../blob/master/bib/tn_ti_sloa052_Thermistor_Temperature_Transducer_to_ADC_Application.pdf)
 
 ## Tutorials
 [How to Simulate a Variable Resistor in LTSpice](../blob/master/bib/tut_Simulate_Variable_Resistor_LTSpice.pdf)
