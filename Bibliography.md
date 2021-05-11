@@ -8,59 +8,17 @@ There are many resource available for RTD project.
 
 ## Application Notes
 
-### Temperature Sensing Technologies
-by Bonnie Baker 1998
-
-This application note will cover the most popular temperature sensor technologies to a level of detail that will give the reader insight into how to determine which sensor is most appropriate for the application.
-
-
 [Temperature Sensing Technologies](../blob/master/bib/tn_mcp_an679_Temperature Sensing Technologies.pdf)
-
-
-### Understanding Ratiometric Conversions
-by Russell Anderson 2004
-
-Ratiometric measurements change the reference from being a voltage or
-current to a component such as a resistor that has much tighter tolerances. This
-application note discusses the accuracy limits of both analog-to-digital conversions and
-different ratiometric configurations
 
 [Understanding Ratiometric Conversions](../blob/master/bib/an_ti_sbaa110_Understanding ratiometric conversions.pdf)
 
-### A Basic Guide to RTD Measurements
-by Joseph Wu
-
-This application note is a simple guide to how RTD measurements, it describe different circuit designs 
-precision ADCs to measure two-, three-, and four-wire RTD measurement.
-
 [A Basic Guide to RTD Measurements](../blob/master/bib/an_ti_sbaa275_A_BasicGuide_RTD_Measurements_Joseph_Wu.pdf)
-
-### Hardware-Compensated Ratiometric 3-Wire RTD System
-by Ryan Andrews and Collin Wells
-
-Verified design from TI, which uses a resistance temperature detector (RTD) in a 3-wire configuration and a 24-bit ΔΣ
-ADC with two IDAC that excite the 3-wire RTD creating a differential voltage across the RTD that is then converted into a digital output code.
 
 [Hardware-Compensated Ratiometric 3-Wire RTD System](../blob/master/bib/an_ti_tidu145_Hardware-Compensated Ratiometric 3-Wire RTD System.pdf)
 
-### Analog Front End (AFE) for Sensing Temperature in Smart Grid Applications Using RTD
-by PRAHLAD SUPEDA and VIVEK GOPALAKRISHNAN 2014
-Reference design for ADS1248 with a 3-Wire RTD configuration. Include schematics, PCB recommendation and BOM.
-A test setup is proposed.
-
 [Analog Front End (AFE) for Sensing Temperature in Smart Grid Applications Using RTD](../blob/master/bib/an_ti_tidu575_AFE_sensing_Temperature_using_RTD.pdf)
 
-### Precision Temperature-Sensing With RTD Circuits
-by Bonnie Baker 2008
-Reference design for MCP3201 with filters and current generators using Op-AMps. This circuit is properly calibrated, and temperature
-correction coefficients are stored in the PIC, it can achieve ±0.01°C accuracy.
-
 [Precision Temperature-Sensing With RTD Circuits](../blob/master/bib/tn_mcp_an687c_Precision Temperature-Sensing With RTD Circuits.pdf)
-
-### Thermistor Temperature Transducer to ADC Application
-by John Bishop
-
-One operational-amplifier (op-amp) application is converting and conditioning signals from transducers into signals that other devices.
 
 [Thermistor Temperature Transducer to ADC Application](../blob/master/bib/tn_ti_sloa052_Thermistor_Temperature_Transducer_to_ADC Application.pdf)
 
