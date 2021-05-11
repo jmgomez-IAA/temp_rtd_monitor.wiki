@@ -71,8 +71,8 @@ One operational-amplifier (op-amp) application is converting and conditioning si
 
 [TI ADS124x 24-Bit, 2-kSPS, Analog-To-Digital Converters With Programmable Gain Amplifier (PGA) For Sensor Measurement](../blob/master/bib/ds_adc_ti_ads1248_24bit_ADC_wPGA_wSPI.pdf)
 
-[TI ADS111x Ultra-Small, Low-Power, I 2 C-Compatible, 860-SPS, 16-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator](../blob/master/bib/
-ds_adc_ti_ads1115_16bit_ADC_wPGA_wI2C.pdf)
+[TI ADS111x Ultra-Small, Low-Power, I 2 C-Compatible, 860-SPS, 16-Bit ADCs With Internal Reference, Oscillator, and Programmable Comparator](../blob/master/bib/ds_adc_ti_ads1115_16bit_ADC_wPGA_wI2C.pdf)
+
 [MCP 2.7V 4-Channel/8-Channel 12-Bit A/D Converters with SPI Serial Interface](../blob/master/bib/ds_adc_mcp_mcp3208_2.7V_8Ch_12-Bit_ADC_wSPI.pdf)
 
 [AD AD7713 4-Channel 24-Bit Loop-Powered Signal Conditioning ADC with SMBus](../blob/master/bib/ds_adc_analog_AD7713_Signal_Conditioning_ADC_wPGA_wSMbus.pdf)
