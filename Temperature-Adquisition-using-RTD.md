@@ -25,7 +25,8 @@ There are
 
 ## Transference equation
 
-The most usual approximation to convert RTD value to temperature is to use a look-up table, i.e. doc/dwg_pT1000_resistance_table.png. 
+The most usual approximation to convert RTD value to temperature is to use a look-up table, i.e. 
+![RTD Temperature-Resistance look-up table](img/dwg_pT1000_resistance_table.png)
 
 Those table, usually have a C degree  resolution, in case more preccision is required the Callendar-Van Duse equation migth be used.
 
