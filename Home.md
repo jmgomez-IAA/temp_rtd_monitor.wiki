@@ -47,7 +47,6 @@ The acquisition system is connected in a sandwich with a RPI3 board which will c
 | Resistance measurement method   |             Ratiometric                |
 | DC input voltage                |                   3.3 V                |
 | AC power supply                 |                   3.3 V                |
-| Indication                      |     LED for the RTD in use.            |
+| Indication                      |     None            |
 | Interface connectors            | 4-pin screw-type terminal block for each RTD <br>40-pin Socket Connector with long tails <br>4mm Brass Socket PSU |								
-
 
